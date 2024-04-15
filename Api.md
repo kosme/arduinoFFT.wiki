@@ -2,7 +2,7 @@
 
 # Migrating from versions prior to 2.0
 
-* The object name is now capitalized and the constructor requires a floting-point data type, e.g. "ArduinoFFT<double>" instead of "arduinoFFT".
+* The object name is now capitalized and the constructor requires a floating-point data type, e.g. "ArduinoFFT<double>" instead of "arduinoFFT".
 * All function names are camelCase case now (start with lower-case character), e.g. "windowing()" instead of "Windowing()".
 
 ## Constructors
