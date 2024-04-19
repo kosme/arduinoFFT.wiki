@@ -20,7 +20,7 @@ When including the library, add `#define sqrt_internal sqrt` or `#define sqrt_in
 
 ## `FFT_SQRT_APPROXIMATION`
 
-Uses a square root approximation based on the "Quake 3 fast inverse square root" instead of calling the sqrt() function. More information [here](https://en.wikipedia.org/wiki/Methods_of_computing_square_roots#Iterative_methods_for_reciprocal_square_roots) **This definition superseeds the `sqrt_internal` definition.**
+**This definition superseeds the `sqrt_internal` definition.** Uses a square root approximation based on the "Quake 3 fast inverse square root" instead of calling the sqrt() function. More information [here](https://en.wikipedia.org/wiki/Methods_of_computing_square_roots#Iterative_methods_for_reciprocal_square_roots)
 
 ### Usage
 
