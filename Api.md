@@ -5,6 +5,14 @@
 * The object name is now capitalized and the constructor requires a floating-point data type, e.g. "ArduinoFFT<double>" instead of "arduinoFFT".
 * All function names are camelCase case now (start with lower-case character), e.g. "windowing()" instead of "Windowing()".
 
+# About the number of samples
+
+The number of samples **MUST ALWAYS be a power of 2**. Any other value will produce an infinite loop during the computing phase. Acceptable values are: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, ~~2048~~, ~~4096~~, 8192, 16384.
+
+### Note
+
+There is a bug causing an overflow when `samples==2048` or `samples==4096` and the dominant frequency is not properly detected. Don't use those values until further notice.
+
 ## Constructors
 
 ### `ArduinoFFT<T>()`
