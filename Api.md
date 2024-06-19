@@ -211,6 +211,8 @@ Performs a windowing operation on the data to give more or less weight to differ
   * **FFTDirection::Reverse** Remove the windowing.
 * `withCompensation` (*optional*) *(Since v2.0)* Boolean value regarding the use of compensation factors to correct how the signal is modified during windowing. Defaults to **false**.
 
+See [Windowing](https://github.com/kosme/arduinoFFT/wiki/windowing) for more information regarding the window types.
+
 ## Helper functions
 
 ### `uint8_t revision(void)`
