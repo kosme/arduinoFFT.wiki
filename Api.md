@@ -99,7 +99,7 @@ Offsets the sampled signal so that it is centered around the X-axis of a plot, r
 
 ### `T majorPeak(void)`
 
-Returns an **estimation** of the dominant frequency according to the interpolation of the bigest peak found on the magnitude array.
+Returns an **estimation** of the dominant frequency according to the interpolation of the biggest peak found on the magnitude array.
 
 ### `void majorPeak(T *frequency, T *magnitude)`
 
@@ -112,7 +112,7 @@ Computes an **estimation** of the dominant frequency through interpolation of th
 
 ### `T majorPeak(T *vData, uint_fast16_t samples, T samplingFrequency)`
 
-Returns an **estimation** of the dominant frequency according to the interpolation of the bigest peak found on the magnitude array.
+Returns an **estimation** of the dominant frequency according to the interpolation of the biggest peak found on the magnitude array.
 
 #### Arguments
 
@@ -134,11 +134,11 @@ Computes an **estimation** of the dominant frequency through interpolation of th
 
 ### `T majorPeakParabola(void)`
 
-Returns an **estimation** of the dominant frequency according to interpolation through the parabola equation of the bigest peak found on the magnitude array.
+Returns an **estimation** of the dominant frequency according to interpolation through the parabola equation of the biggest peak found on the magnitude array.
 
 ### `void majorPeakParabola(T *frequency, T *magnitude)`
 
-Computes the interpolated frequency value of the bigest peak found on the magnitude array and its magnitude in arbitrary units using the parabola equation.
+Computes the interpolated frequency value of the biggest peak found on the magnitude array and its magnitude in arbitrary units using the parabola equation.
 
 #### Arguments
 
@@ -147,7 +147,7 @@ Computes the interpolated frequency value of the bigest peak found on the magnit
 
 ### `T majorPeakParabola(T *vData, uint_fast16_t samples, T samplingFrequency)`
 
-Returns an **estimation** of the dominant frequency according to interpolation through the parabola equation of the bigest peak found on the magnitude array.
+Returns an **estimation** of the dominant frequency according to interpolation through the parabola equation of the biggest peak found on the magnitude array.
 
 #### Arguments
 
@@ -157,7 +157,7 @@ Returns an **estimation** of the dominant frequency according to interpolation t
 
 ### `void majorPeakParabola(T *vData, uint_fast16_t samples, T samplingFrequency, T *frequency, T *magnitude)`
 
-Computes the interpolated frequency value of the bigest peak found on the magnitude array and its magnitude in arbitrary units using the parabola equation.
+Computes the interpolated frequency value of the biggest peak found on the magnitude array and its magnitude in arbitrary units using the parabola equation.
 
 #### Arguments
 
