@@ -33,3 +33,11 @@ Stores factors for the FFT computation along with the program instead of computi
 ### Usage
 
 When including the library, add `#define USE_AVR_PROGMEM` before `#include <arduinoFFT.h>`
+
+## `COMPLEX_INPUT` *(Since v2.0.4)*
+
+Does bit reversal on both the real and imaginary parts of the input data. Without this definition, the default behaviour is to assumed that the imaginary part of the input data is irrelevant, which reduces processing time. Add this definition to override that.
+
+### Usage
+
+When including the library, add `#define COMPLEX_INPUT` before `#include <arduinoFFT.h>`
