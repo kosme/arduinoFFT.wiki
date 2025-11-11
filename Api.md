@@ -31,7 +31,7 @@ Returns an arduinoFFT object that will operate on arguments of the type `T` wher
 
 #### Arguments
 
-* `vReal` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vReal` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `vImag` Pointer to a data array of size `samples` and type `T` where the imaginary part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `samplingFrequency` floating point value of type `T` indicating the frequency in Hz at which the data sampling was performed.
@@ -41,15 +41,15 @@ Returns an arduinoFFT object that will operate on arguments of the type `T` wher
 
 ### `void complexToMagnitude(void)`
 
-Processes the computed data and calculates magnitudes from complex numbers. The output will overwrite the first half of the integer data array.
+Processes the computed data and calculates magnitudes from complex numbers. The output will overwrite the first half of the real data array.
 
 ### `void complexToMagnitude(T *vReal, T *vImag, uint_fast16_t samples)`
 
-Processes the computed data and calculates magnitudes from complex numbers. The output will overwrite the first half of the integer data array.
+Processes the computed data and calculates magnitudes from complex numbers. The output will overwrite the first half of the real data array.
 
 #### Arguments
 
-* `vReal` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vReal` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `vImag` Pointer to a data array of size `samples` and type `T` where the imaginary part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 
@@ -67,7 +67,7 @@ Performs the Fast Fourier Transformation using the [Cooley–Tukey algorithm](ht
 
 #### Arguments
 
-* `vReal` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vReal` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `vImag` Pointer to a data array of size `samples` and type `T` where the imaginary part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `dir` Direction on which to perform the transformation. Accepted values are **FFTDirection::Forward** or **FFTDirection::Reverse**
@@ -78,7 +78,7 @@ Performs the Fast Fourier Transformation using the [Cooley–Tukey algorithm](ht
 
 #### Arguments
 
-* `vReal` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vReal` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `vImag` Pointer to a data array of size `samples` and type `T` where the imaginary part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `power` Log base 2 of `samples`.
@@ -94,7 +94,7 @@ Offsets the sampled signal so that it is centered around the X-axis of a plot, r
 
 #### Arguments
 
-* `vData` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vData` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 
 ### `T majorPeak(void)`
@@ -116,7 +116,7 @@ Returns an **estimation** of the dominant frequency according to the interpolati
 
 #### Arguments
 
-* `vData` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vData` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `samplingFrequency` floating point value of type `T` indicating the frequency in Hz at which the data sampling was performed.
 
@@ -126,7 +126,7 @@ Computes an **estimation** of the dominant frequency through interpolation of th
 
 #### Arguments
 
-* `vData` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vData` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `samplingFrequency` floating point value of type `T` indicating the frequency in Hz at which the data sampling was performed.
 * `frequency` Pointer to a variable of type `T` where the interpolated frequency value will be stored.
@@ -151,7 +151,7 @@ Returns an **estimation** of the dominant frequency according to interpolation t
 
 #### Arguments
 
-* `vData` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vData` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `samplingFrequency` floating point value of type `T` indicating the frequency in Hz at which the data sampling was performed.
 
@@ -161,7 +161,7 @@ Computes the interpolated frequency value of the biggest peak found on the magni
 
 #### Arguments
 
-* `vData` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vData` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `samples` Size of the data array in number of elements.
 * `samplingFrequency` floating point value of type `T` indicating the frequency in Hz at which the data sampling was performed.
 * `frequency` Pointer to a variable of type `T` where the interpolated frequency value will be stored.
@@ -223,6 +223,6 @@ Returns the current revision of the arduinoFFT library with the format 0xMn wher
 
 Replaces the internal data array pointers with new pointers.
 
-* `vReal` Pointer to a data array of size `samples` and type `T` where the integer part of the data is stored and will be processed.
+* `vReal` Pointer to a data array of size `samples` and type `T` where the real part of the data is stored and will be processed.
 * `vImag` Pointer to a data array of size `samples` and type `T` where the imaginary part of the data is stored and will be processed.
 * `samples` (*optional*) Size of the data array in number of elements. Only necessary if the number of elements has changed since object creation.
